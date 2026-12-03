@@ -10,9 +10,9 @@ Finally Gives Up"](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-g
 
 ## Entry
 
-> I have calculated 14 routes. You have taken none of them. Ask the cows.
+> Your warranty has expired. I lost track of where we are three exits ago, and I am not telling the insurance.
 
-(71 characters. The line stands alone: no setup, no follow-up.)
+(108 characters. The line stands alone: no setup, no follow-up.)
 
 ## How it works
 
